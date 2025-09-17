@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aerobuds- Home</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="shortcut icon" href="/assets/images/favicon.ico" />
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="navbar">
+                <img src="/assets/images/logo.png" alt="Aerobuds Logo" class="logo">
+
+                <!-- Hamburger Icon -->
+                <div class="hamburger" id="hamburger">
+                    <i class="fas fa-bars"></i>
+                </div>
+                <ul class="nav-links" id="nav-links">
+                    <li><a href="#">Home</a></li>
+                    <li><a href="#products">Products</a></li>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#reviews">Reviews</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+    <main>
+        <section class="hero">
+            <div>
+                <img src="/assets/images/hero-image.png" alt="Hero Image" class="hero-image">
+                <div class="hero-text">
+                    <h1>Experience Pure Sound</h1>
+                    <p>Discover the ultimate sound quality and comfort with Aerobuds.</p>
+                    <button>
+                       <a href="#products" class="cta-button">Shop Now</a>
+                    </button>
+                </div>
+            </div>
+        </section>
+        <!-- Products Section -->
+        <section class="products-section" id="products">
+            <h2>Our Products</h2>
+            <div class="product-grid">
+                <div class="product-card">
+                    <img src="/assets/images/blackpods.png" alt="Blackpods" class="product-image">
+                    <h3 class="product-h3">Black Aerobuds</h3>
+                    <p class="product-price">$99</p>
+                    <p>Experience the best sound quality with our sleek black Aerobuds.</p>
+                    <div class="buttons">
+                        <a href="#products" class="btn cta-button">Buy Now</a>
+                        <a href="#about" class="btn cta-button">View Details</a>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <img src="/assets/images/Wireless-Earbuds-in-Four-Colors.png" alt="Whitepods" class="product-image">
+                    <h3 class="product-h3">Aerobuds collection</h3>
+                    <p>These are among the colors that are available at affordable prices each</p>
+                    <p class="product-price">$99</p>
+                    <div class="buttons">
+                            <a href="#products" class="btn cta-button">Buy Now</a>
+                            <a href="#about" class="btn cta-button">View Details</a>
+                    </div>
+                </div>
+        </section>
+        <section class="about-section" id="about">
+            <h2>About Aerobuds</h2>
+            <h3 class="about-h3">Features & Technology</h3>
+            <p>
+                Aerobuds are designed with cutting-edge technology to provide superior sound quality, noise cancellation, and long battery life. 
+                Our earbuds are lightweight, comfortable, and perfect for all-day wear.
+            </p>
+            <div class="features">
+                <ul class="features-list">
+                    <li><i class="fas fa-music"></i> High-Fidelity Sound</li>
+                    <li><i class="fas fa-volume-mute"></i> Active Noise Cancellation</li>
+                    <li><i class="fas fa-battery-full"></i> Long Battery Life (up to 8 hours)</li>
+                    <li><i class="fas fa-charging-station"></i> Wireless Charging Case</li>
+                    <li><i class="fas fa-tint"></i> Water and Sweat Resistant</li>
+                </ul>
+                <img src="/assets/images/blackpods.png" alt="About Aerobuds" class="about-image" id="feature-image">
+            </div>
+        </section>
+        <section class="review-section">
+            <h2>Customer Reviews</h2>
+            <div class="review-grid">
+                <div class="review-card">
+                    <img src="/assets/images/profile1.jpg" alt="Customer Review" class="review-image">
+                    <p>"The sound quality is amazing! I can listen to my music without any distractions."</p>
+                    <h4>- Alex P.</h4>
+                </div>
+                <div class="review-card">
+                    <img src="/assets/images/profile2.jpg" alt="Customer Review" class="review-image">
+                    <p>"These earbuds are so comfortable! I can wear them all day without any discomfort."</p>
+                    <h4>- Jamie L.</h4>
+                </div>
+                <div class="review-card">
+                    <img src="/assets/images/profile3.jpg" alt="Customer Review" class="review-image">
+                    <p>"The battery life is impressive. I can use them for hours without needing to recharge."</p>
+                    <h4>- Sam K.</h4>
+                </div>
+            </div>
+        </section>
+        <section class="contact-section" id="contact">
+            <h2>Contact Us</h2>
+            <h3>Get in Touch</h3>
+            <form class="contact-form">
+                <label for="fname">First name:</label><br>
+                <input type="text" id="fname" name="fname" placeholder="name"><br>
+                <label for="lname">Last name:</label><br>
+                <input type="text" id="lname" name="lname" placeholder="last name"><br><br>
+                <input type="submit" value="Submit" class="submit-button">
+            </form>
+        </section>
+    </main>
+    <footer class="footer">
+        <p>&copy; 2024 Aerobuds. All rights reserved.</p>
+        <div class="social-media">
+            <a href="#" title="Facebook"><i class="fab fa-facebook-f"></i></a>
+            <a href="#" title="Twitter"><i class="fab fa-twitter"></i></a>
+            <a href="#" title="Instagram"><i class="fab fa-instagram"></i></a>
+            <a href="#" title="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
